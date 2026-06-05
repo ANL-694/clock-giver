@@ -1,0 +1,12 @@
+{
+    "entry": "clock-giver.js",
+    "name": "clock-giver",
+    "type": "lse-quickjs",
+    "version": "1.0.0",
+    "description": "1.0.0",
+    "dependencies": [
+        {
+            "name": "legacy-script-engine-quickjs"
+        }
+    ]
+}
